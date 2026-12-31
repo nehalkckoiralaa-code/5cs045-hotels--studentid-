@@ -1,0 +1,26 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	text-decoration-color: darkslateblue;
+}
+
+body{
+	background: lightseagreen;
+}
+
+
+
+table{
+	margin: 5px;
+	padding: 10px;
+	text-align: center;
+}
+
+.tr{
+	padding: 10px;
+}
+
+h1{
+	text-align: center;
+}
+
